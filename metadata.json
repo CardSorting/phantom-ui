@@ -1,0 +1,5 @@
+{
+  "name": "Gemini UI Replicator",
+  "description": "Upload a UI screenshot and instantly generate an interactive React + Tailwind wireframe using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
